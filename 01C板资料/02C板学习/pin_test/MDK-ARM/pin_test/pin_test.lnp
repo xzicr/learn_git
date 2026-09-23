@@ -1,0 +1,26 @@
+--cpu=Cortex-M4.fp
+"pin_test\main.o"
+"pin_test\gpio.o"
+"pin_test\stm32f4xx_it.o"
+"pin_test\stm32f4xx_hal_msp.o"
+"pin_test\stm32f4xx_hal_tim.o"
+"pin_test\stm32f4xx_hal_tim_ex.o"
+"pin_test\stm32f4xx_hal_rcc.o"
+"pin_test\stm32f4xx_hal_rcc_ex.o"
+"pin_test\stm32f4xx_hal_flash.o"
+"pin_test\stm32f4xx_hal_flash_ex.o"
+"pin_test\stm32f4xx_hal_flash_ramfunc.o"
+"pin_test\stm32f4xx_hal_gpio.o"
+"pin_test\stm32f4xx_hal_dma_ex.o"
+"pin_test\stm32f4xx_hal_dma.o"
+"pin_test\stm32f4xx_hal_pwr.o"
+"pin_test\stm32f4xx_hal_pwr_ex.o"
+"pin_test\stm32f4xx_hal_cortex.o"
+"pin_test\stm32f4xx_hal.o"
+"pin_test\stm32f4xx_hal_exti.o"
+"pin_test\system_stm32f4xx.o"
+"pin_test\startup_stm32f407xx.o"
+--strict --scatter "pin_test\pin_test.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "./pin_test/\pin_test.map" -o pin_test\pin_test.axf
